@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#D32F2F"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/iv_result_back"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_centerVertical="true"
+            android:src="@android:drawable/ic_menu_revert" />
+
+        <TextView
+            android:id="@+id/tv_result_toolbar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/iv_result_back"
+            android:layout_marginLeft="16dp"
+            android:layout_centerVertical="true"
+            android:text="Kết quả đề thi số 1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_result_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bạn KHÔNG ĐẠT."
+        android:textColor="#D32F2F"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginVertical="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Điểm của bạn"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+            <TextView
+                android:id="@+id/tv_result_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0/25"
+                android:textColor="#D32F2F"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Điểm đạt là 21/25 câu."
+                android:textColor="#757575"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@android:drawable/progress_horizontal">
+            <TextView
+                android:id="@+id/tv_result_percent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="0%"
+                android:textColor="#D32F2F"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:layout_marginTop="2dp"
+        android:padding="12dp">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thời gian làm bài" android:textColor="#555555"/>
+            <TextView android:id="@+id/tv_time_spent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:05" android:textStyle="bold" android:textColor="#000000"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thời gian còn lại" android:textColor="#555555"/>
+            <TextView android:id="@+id/tv_time_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="18:55" android:textStyle="bold" android:textColor="#000000"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:background="#FFFFFF">
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Σ 25" android:gravity="center" android:background="#BBDEFB" android:textColor="#000000" android:textStyle="bold"/>
+        <TextView android:id="@+id/tv_filter_correct" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="✓ 0" android:gravity="center" android:textColor="#2E7D32"/>
+        <TextView android:id="@+id/tv_filter_wrong" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="✗ 0" android:gravity="center" android:textColor="#D32F2F"/>
+        <TextView android:id="@+id/tv_filter_unanswered" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="⊘ 25" android:gravity="center" android:textColor="#555555"/>
+    </LinearLayout>
+
+    <GridView
+        android:id="@+id/grid_view_result_numbers"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="8dp"
+        android:padding="8dp"
+        android:numColumns="5"
+        android:horizontalSpacing="12dp"
+        android:verticalSpacing="12dp" />
+</LinearLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#0066CC">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Biển báo giao thông"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tab_layout_signs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0066CC"
+        app:tabTextColor="#B3FFFFFF"
+        app:tabSelectedTextColor="#FFFFFF"
+        app:tabMode="scrollable"
+        app:tabIndicatorColor="#FFFFFF"
+        app:tabIndicatorHeight="3dp"/>
+
+    <ListView
+        android:id="@+id/lv_traffic_signs"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="4dp"
+        android:paddingTop="4dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>

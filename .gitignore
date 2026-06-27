@@ -1,0 +1,23 @@
+# Android Studio & Gradle
+.gradle/
+/build/
+/local.properties
+/.idea/
+*.iml
+*.iws
+*.ipr
+
+# Misc
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# User-specific
+google-services.json
+*.log
+
+# Secrets & Signing
+*.jks
+*.keystore
+/release/

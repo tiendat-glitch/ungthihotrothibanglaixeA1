@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimaryCustom">#0056A0</color>
+    <color name="colorOrange">#FF9800</color>
+    <color name="colorRed">#F44336</color>
+    <color name="colorLightGreen">#8BC34A</color>
+    <color name="colorTeal">#26C6DA</color>
+    <color name="colorBrown">#795548</color>
+    <color name="colorGreyBlue">#607D8B</color>
+    <color name="colorBlue">#2196F3</color>
+    <color name="colorPurple">#BA68C8</color>
+    <color name="alertBackground">#E8F5E9</color>
+    <color name="alertText">#2E7D32</color>
+</resources>

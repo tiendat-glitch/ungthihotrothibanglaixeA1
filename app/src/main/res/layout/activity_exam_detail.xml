@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="12dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/tv_exam_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ôn tập câu hỏi"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/tv_timer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="20:00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#D32F2F"
+                android:layout_marginRight="8dp"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btn_clear_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Xóa nội dung"
+                android:textSize="12sp"
+                android:backgroundTint="#757575"
+                android:textColor="#FFFFFF"
+                style="?android:attr/buttonStyleSmall"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/layout_main_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_question_number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Câu 1/25:"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#2E7D32"/>
+
+                    <TextView
+                        android:id="@+id/tv_question_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Nội dung câu hỏi"
+                        android:textSize="16sp"
+                        android:textColor="#212121"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="8dp"/>
+
+                    <ImageView
+                        android:id="@+id/iv_question_image"
+                        android:layout_width="match_parent"
+                        android:layout_height="160dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginBottom="12dp"
+                        android:visibility="gone"/>
+
+                    <RadioGroup
+                        android:id="@+id/rg_options"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <RadioButton android:id="@+id/rb_option_a" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textSize="15sp" android:layout_marginBottom="4dp"/>
+                        <RadioButton android:id="@+id/rb_option_b" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textSize="15sp" android:layout_marginBottom="4dp"/>
+                        <RadioButton android:id="@+id/rb_option_c" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textSize="15sp" android:layout_marginBottom="4dp"/>
+                        <RadioButton android:id="@+id/rb_option_d" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textSize="15sp" android:layout_marginBottom="4dp"/>
+                    </RadioGroup>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp">
+                        <Button
+                            android:id="@+id/btn_show_answer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Đáp án"
+                            android:backgroundTint="#009688"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"
+                            android:layout_alignParentRight="true"/>
+                    </RelativeLayout>
+                </LinearLayout>
+            </ScrollView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <GridView
+                    android:id="@+id/grid_view_numbers"
+                    android:layout_width="match_parent"
+                    android:layout_height="115dp"
+                    android:numColumns="5"
+                    android:horizontalSpacing="4dp"
+                    android:verticalSpacing="4dp"/>
+
+                <Button
+                    android:id="@+id/btn_submit_exam"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="NỘP BÀI"
+                    android:backgroundTint="#D32F2F"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"
+                    android:visibility="gone"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_empty_state"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_empty_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/empty_wrong_list"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textColor="#212121"
+                android:lineSpacingExtra="4dp"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
